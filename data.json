@@ -1,6 +1,1820 @@
 {
-  "updated_at": "2026-12-02T02:54:09.011Z",
+  "updated_at": "2026-12-03T07:41:55.630Z",
   "tools": [
+    {
+      "id": "ph-1329863",
+      "name": "Stepthrough",
+      "tagline": "Free hands-on AI training for office work, step by step",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/c93b9083-a47e-4ef9-aceb-0ae9d941ad2d.svg?auto=format",
+      "url": "https://www.producthunt.com/r/EOEARRDS2ZSVBE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "dev"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/stepthrough?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1338608",
+      "name": "Super Agent",
+      "tagline": "Your Always-on Agent Team",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/88e3e433-8e07-4d85-b2c8-9878c3d1413f.svg?auto=format",
+      "url": "https://www.producthunt.com/r/NDNKURGFVTV7RP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "productivite",
+        "dev"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/super-agent-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1337320",
+      "name": "SlashForms",
+      "tagline": "The landing page, the form & the follow-up from one sentence",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/72f8907c-c2d5-4f70-9123-e60cf892c3a2.png?auto=format",
+      "url": "https://www.producthunt.com/r/KXAVSYY43OERV4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "productivite",
+        "dev"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/slashforms?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1330576",
+      "name": "Photo2Vector",
+      "tagline": "Turn any photo into a laser-ready vector, free",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/0c3d8754-6486-4d0e-b99c-452c64586325.png?auto=format",
+      "url": "https://www.producthunt.com/r/4SFHBTFWXMV5OJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "design",
+        "image"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/photo2vector?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1336827",
+      "name": "PubCoder 6.1",
+      "tagline": "Ask Claude to build your interactive book, in a desktop app",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/84d47d07-9c1f-46b5-a73d-1b5d71dfb56d.png?auto=format",
+      "url": "https://www.producthunt.com/r/MBRJA5LC6BKRDA?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "design"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/pubcoder?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1338815",
+      "name": "Vibe PCB",
+      "tagline": "Describe a circuit. An agent drafts the schematic.",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/launch-image-uploads/b4208eb4-ebb6-4c5a-a23a-8f0310c127b9/6904ded006f47ee6143f230d0909b15132ac40d12d4b86c92e2a375e8c9e815b.png?auto=format",
+      "url": "https://www.producthunt.com/r/6BNBVBL7ZFCEJN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "dev"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/vibe-pcb?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1329959",
+      "name": "Mockuplabs.ai",
+      "tagline": "The First Agent-Powered Personalized Ecommerce Design Tool",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/99fe0ece-7fd2-43bb-b2b8-db78b30b14e4.png?auto=format",
+      "url": "https://www.producthunt.com/r/BFTQJZBPMRWIED?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "design"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/mockuplabs-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1330976",
+      "name": "Orvelle Editions",
+      "tagline": "Personalized hardcover books, illustrated from your story",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/513d37ff-9689-4f61-9fc2-0defe264a383.png?auto=format",
+      "url": "https://www.producthunt.com/r/XPCBJIMXEQJH2P?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "autre"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/orvelle-editions?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1339185",
+      "name": "manybots",
+      "tagline": "share one live Claude Code, Codex or Antigravity session",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/c3621c48-4fb9-4392-a31d-8c142952c104.svg?auto=format",
+      "url": "https://www.producthunt.com/r/IFEZ5Y5NJFPRQX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "dev"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/manybots?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1338640",
+      "name": "Subora",
+      "tagline": "100% local auto captions & jump cuts for Reels & Shorts",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/64396540-206e-485e-989a-8b97581ea30d.png?auto=format",
+      "url": "https://www.producthunt.com/r/H5NUBKXVBUAQ6N?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "video"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/subora?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1329009",
+      "name": "Arrumo AI Video Editor",
+      "tagline": "An AI agent edits your videos. You approve every step",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/0f5d38ab-a131-496f-bae0-9e09bd3d9134.gif?auto=format",
+      "url": "https://www.producthunt.com/r/HUC4RYMBWKGNKX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "video"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/arrumo-ai-video-editor?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1320466",
+      "name": "HCS Chat Archive",
+      "tagline": "Turn ChatGPT chats into reusable knowledge",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/d42a351b-232b-42f0-b8f2-074ceba7fbff.png?auto=format",
+      "url": "https://www.producthunt.com/r/SAHKXAAVBWYFT6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "productivite"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/hcs-chat-archive?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1337949",
+      "name": "Subflowr",
+      "tagline": "Agentic AI publishing across 16+ social & dev networks",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/0da4df2c-0f6c-4c7f-99e5-295c788078fb.png?auto=format",
+      "url": "https://www.producthunt.com/r/PXRZ6MXD4MPKCW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "dev"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/subflowr?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1339257",
+      "name": "wedplanner.io",
+      "tagline": "Online wedding planning for couples and wedding planners",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/09fe8897-2f2f-47b8-9c0b-1b65b6d1eacc.jpeg?auto=format",
+      "url": "https://www.producthunt.com/r/HRYEPVXA7I2A2K?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "productivite"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/wedplanner-io?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1329583",
+      "name": "Cogundi",
+      "tagline": "Make your business visible to AI assistants",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/ca438994-8b14-46d5-bf48-f9d45099be0e.png?auto=format",
+      "url": "https://www.producthunt.com/r/Y7XD6U5PTVMGQE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "autre"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/cogundi?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1339523",
+      "name": "AI Hardware Finder",
+      "tagline": "Discover, compare and understand AI hardware",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/6cfc77d1-b43e-4022-9fa3-5684b3cab1a6.png?auto=format",
+      "url": "https://www.producthunt.com/r/65UCVY6WFQAKWK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "autre"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/ai-hardware-finder?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1339338",
+      "name": "SupportBot",
+      "tagline": "Self-improving AI support for groups and private chats",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/d081a5e1-8403-4bca-a0c0-75c3b10b86cc.png?auto=format",
+      "url": "https://www.producthunt.com/r/3EZRNA3G352UB6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "autre"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/supportbot-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1339071",
+      "name": "Paulo",
+      "tagline": "Free CV and Cover Letter Builder for Any Job Post",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/fa1d94a9-d328-4693-a926-d5ace734c4f2.png?auto=format",
+      "url": "https://www.producthunt.com/r/6EJ22H7S3CSPPE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "productivite",
+        "dev"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/paulo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1339196",
+      "name": "eSoftStudio",
+      "tagline": "Free Online Tools, AI Software & Business Technology Guides",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/84c9ab64-8ead-428d-a3e4-936a3eadc44f.svg?auto=format",
+      "url": "https://www.producthunt.com/r/OOXOG3RGOQ5HLR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "productivite",
+        "dev"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/esoftstudio?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1336499",
+      "name": "Skycarta",
+      "tagline": "Your astrocartography map: all 40 planetary lines, free",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/fd675ac4-4e01-438e-baa8-5050ab1b0f5b.svg?auto=format",
+      "url": "https://www.producthunt.com/r/PAUVOH5IW5EWPV?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "autre"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/skycarta?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1335003",
+      "name": "GlowUp 360",
+      "tagline": "AI glow-up coach for your face, hair, skin, style and body",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/d70dd2d7-34d3-4434-8148-1d05f58c0819.svg?auto=format",
+      "url": "https://www.producthunt.com/r/PMZXSO5ADQXTGO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "autre"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/glowup-360?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1339121",
+      "name": "DraftScreens",
+      "tagline": "Design mobile apps that don’t look AI‑made.",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/a39423be-dec2-47eb-8374-61929a56d8c9.png?auto=format",
+      "url": "https://www.producthunt.com/r/OBBZZYY3G6UAZV?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "design"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/draftscreens?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1323380",
+      "name": "Songbrain",
+      "tagline": "Your song's best 15 seconds, and 7 reels cut around them",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/98660b71-406d-4d4b-b973-ad3140246e24.webp?auto=format",
+      "url": "https://www.producthunt.com/r/STPOK633UKTSPS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "audio",
+        "marketing"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/songbrain?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1338215",
+      "name": "All Puzzles",
+      "tagline": "178 AI agents, automations and web apps to try in-browser",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/6894e26f-6b2b-4c84-96d4-bf5e036ca1e5.png?auto=format",
+      "url": "https://www.producthunt.com/r/AYXVZD6GRDAAS3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "dev"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/all-puzzles?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1338255",
+      "name": "AI Santa Video",
+      "tagline": "Personalized 10s Santa video that says your child's name",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/d82d027b-d2ca-4211-bdb3-7adddb8cf7af.png?auto=format",
+      "url": "https://www.producthunt.com/r/LHZV6QLTWFSFLZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "video"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/ai-santa-video-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1339511",
+      "name": "Greysound Pro",
+      "tagline": "A free desktop DAW with an AI CoProducer built in",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/6fb8deb6-4489-4395-8bba-3a3a634ca5ff.png?auto=format",
+      "url": "https://www.producthunt.com/r/DVIQI3XGAXGYM6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "audio"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/greysound?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1333311",
+      "name": "SayCat",
+      "tagline": "Say it once. The right phone rings.",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/1dad0b92-dc60-452f-ace3-06c0b7291227.jpeg?auto=format",
+      "url": "https://www.producthunt.com/r/B6JSHKFWYR6RNO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "productivite"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/saycat?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1336850",
+      "name": "Souffleur",
+      "tagline": "Free AI overlay that stays out of your screen share",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/de0019b0-43ae-43e5-8db8-318678178c0f.png?auto=format",
+      "url": "https://www.producthunt.com/r/KUNY5BOJCP6PR4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "productivite"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/souffleur?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1339226",
+      "name": "Hacksessible",
+      "tagline": "AI pentesting guided by business risk",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/2ad0b4c0-fa31-49a8-861c-81af83ae1d0e.png?auto=format",
+      "url": "https://www.producthunt.com/r/S3S4MLS4APG7FC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "dev"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/hacksessible?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1339388",
+      "name": "UXCheck Studio",
+      "tagline": "AI-assisted website UX audits for desktop and mobile",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/7417cd1d-dffe-4582-b808-fce312c42f6f.png?auto=format",
+      "url": "https://www.producthunt.com/r/ZLHQDPZJPRO3DI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "design",
+        "productivite"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/uxcheck-studio?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1328964",
+      "name": "zRev AI llms.txt Generator and Grader",
+      "tagline": "Grade your llms.txt, or draft one from your own pages",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/dcbaf792-b10b-41a8-a918-66418f69d1da.png?auto=format",
+      "url": "https://www.producthunt.com/r/Z4UB3I56E735ZI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "marketing"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/zrev-ai-llms-txt-generator-and-grader?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1339369",
+      "name": "TipTalk",
+      "tagline": "Know what to say next in any call, live",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/c84cb348-2940-4257-a67b-83d75ef3bb91.svg?auto=format",
+      "url": "https://www.producthunt.com/r/IHMPEG5L36EPC4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "productivite"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/tiptalk-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1339259",
+      "name": "Quorra",
+      "tagline": "A conviction model that holds beliefs as facts arrive",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/cf1cccb3-f1e3-4cd4-b0b0-f26b0b8078bf.svg?auto=format",
+      "url": "https://www.producthunt.com/r/THGAKGYAY2JYM2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "dev"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/quorra?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1324630",
+      "name": "Auto-QA",
+      "tagline": "Open-source Playwright MCP & CLI with $0 local E2E replay",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/85b55a3d-844b-4465-8bdf-8163e109e444.png?auto=format",
+      "url": "https://www.producthunt.com/r/GF3U32EER6LIVA?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "dev"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/auto-qa?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1339079",
+      "name": "Beyond Powered",
+      "tagline": "Beyond Powered creates practical, high-quality e-books.",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/7caf7217-9d2c-46b6-9a6c-59c3cce55cca.png?auto=format",
+      "url": "https://www.producthunt.com/r/RZDDZ5HKIQGX5I?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "autre"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/beyond-powered?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1333802",
+      "name": "Share Me",
+      "tagline": "Showcase your indie site + get a free AI pitch draft",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/ecb06631-c4ea-4df4-91d3-4706a7b372fa.svg?auto=format",
+      "url": "https://www.producthunt.com/r/EDJ4TQDKVRW62U?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "autre"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/share-me-indie-web-free-ai-list-draft?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1324135",
+      "name": "Ninthmoon",
+      "tagline": "Continuous reproductive care that remembers your journey",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/c2201473-9d94-4fa9-b2d3-a9be17e8888c.png?auto=format",
+      "url": "https://www.producthunt.com/r/BGN5HHKSIR2PSW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "autre"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/ninthmoon?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1333954",
+      "name": "WorkReceipt",
+      "tagline": "Job photos in, a customer-ready work report out",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/784c65e6-ca44-4fac-8819-fa211ef7fecd.svg?auto=format",
+      "url": "https://www.producthunt.com/r/5K3G6KXY4PT2NP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "productivite"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/workreceipt?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1339251",
+      "name": "Vera by Business Intelligence DNA",
+      "tagline": "AI receptionist and sales rep for small business phones",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/8aee2a2a-56b4-4bcd-8fab-904ee88eb19d.svg?auto=format",
+      "url": "https://www.producthunt.com/r/67NSLZTMT6WIVJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "productivite"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/vera-by-business-intelligence-dna?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1326375",
+      "name": "index.guru",
+      "tagline": "the AI directory",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/bd0a53c4-e9fa-4af9-be4a-fa40192eb6d4.svg?auto=format",
+      "url": "https://www.producthunt.com/r/WPRXD62LE7REJZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "autre"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/index-guru?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1339286",
+      "name": "EbookForge.app",
+      "tagline": "Write a book with AI and publish it on Amazon KDP",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/launch-image-uploads/9eee5353-1257-48ba-be63-9c63bb0d6b2d/b9224630f22eb0bf8e8511430105fa018f1f8634a39075dcd9b7726c6de71028.jpeg?auto=format",
+      "url": "https://www.producthunt.com/r/ZGKIEOMNEJH7XM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "ecriture"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/ebookforge-app?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1338008",
+      "name": "Winsly AI",
+      "tagline": "Accelerate your career by role-playing the critical convos.",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/f4684580-f54f-4e39-a362-e4b3f8cdcf2a.png?auto=format",
+      "url": "https://www.producthunt.com/r/OIOVXGUTGROCUJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "productivite"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/winsly-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1337352",
+      "name": "Nerd Ofertas MCP",
+      "tagline": "Ask Claude if a Brazilian deal is actually a deal",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/5855ffe4-bca7-4b98-96dd-1ca03518e375.png?auto=format",
+      "url": "https://www.producthunt.com/r/A43ZLKKBUTNM25?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "productivite"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/nerd-ofertas-mcp?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1338335",
+      "name": "Ninhle AI SEO Assistant",
+      "tagline": "Claude-powered SEO & GEO autopilot for WordPress",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/7271469a-61b0-4265-9df4-f1fcb57714bf.jpeg?auto=format",
+      "url": "https://www.producthunt.com/r/PBX2UC7T65S53N?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "marketing"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/ninhle-ai-seo-assistant?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1338873",
+      "name": "Quietpaper",
+      "tagline": "A calm newspaper from the sources you choose",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/aaaac55d-8d7f-4ac3-805d-8148f7e34ed0.png?auto=format",
+      "url": "https://www.producthunt.com/r/MXCMP6ZVBLB33N?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "productivite"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/quietpaper?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1324569",
+      "name": "Thrivea",
+      "tagline": "Free hiring for startups, HR for every day after",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/2f75a8c4-ab00-4171-b57b-8da09f9967c9.svg?auto=format",
+      "url": "https://www.producthunt.com/r/HAVQDTL6ZU6NII?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "autre"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/thrivea?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1333286",
+      "name": "Wellows 2.0",
+      "tagline": "Get cited in ChatGPT and Google AI, and stay cited",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/12ad52a3-8dde-4c07-8a2a-00f9b332207f.gif?auto=format",
+      "url": "https://www.producthunt.com/r/243GL5ZFTVGP75?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "marketing"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/wellows-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1339402",
+      "name": "Friday",
+      "tagline": "Claude Code writes it. Codex reviews it. You ship it.",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/9d876e88-0a5e-44d1-81a2-4afef3f945d3.png?auto=format",
+      "url": "https://www.producthunt.com/r/HPIA64DWABUBEF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "dev"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/friday-work?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1333314",
+      "name": "Atelier by Drippy",
+      "tagline": "AI-Powered 3D Creative Studio for Modern Streetwear Brands",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/08b14e33-9b89-4135-9361-55bffab3b281.png?auto=format",
+      "url": "https://www.producthunt.com/r/YT2LCPZ7WSJ56W?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "design"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/drippy-beta?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1328304",
+      "name": "Localhero.ai",
+      "tagline": "Make your app multilingual",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/456584c6-9125-4a7b-922c-043a544bfeb5.png?auto=format",
+      "url": "https://www.producthunt.com/r/ZQ35L2CK6E7NT7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "dev"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/localhero-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1339741",
+      "name": "Kai",
+      "tagline": "AI sticky notes: your memories at the speed of AI",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/7e850185-1258-4ea9-ae99-e00a960a764c.png?auto=format",
+      "url": "https://www.producthunt.com/r/HYCIX4AJFST3N6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "productivite"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/kai-9001?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1338878",
+      "name": "Phanera",
+      "tagline": "Open-source AI personas that usability test your website",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/launch-image-uploads/8cd560a0-8da0-4f68-b502-7f74838a18c8/1c311543dea005d26582aae74b77fa8fad5559ca7bf3b012c06524786daef198.png?auto=format",
+      "url": "https://www.producthunt.com/r/JFHHGS3DFVDB55?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "autre"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/phanera?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1337689",
+      "name": "Software Factory Security",
+      "tagline": "Access control for fleets of AI coding agents",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/400ef7da-4a45-4216-bda8-8064db26bf41.png?auto=format",
+      "url": "https://www.producthunt.com/r/XOCZGXYVQRGCCH?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "dev"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/permit-io?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1333124",
+      "name": "GWork",
+      "tagline": "A safe way to bring AI to employees where they already work",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/e72d9fab-8be8-4b4f-a004-81d50c58adf0.png?auto=format",
+      "url": "https://www.producthunt.com/r/ZEQD75MQ2F4RGE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "productivite"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/gptbots-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1339320",
+      "name": "Atelier Social MCP",
+      "tagline": "Let your AI agent run your social media",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/1b5d8860-ac77-4ec4-988a-67f992223546.png?auto=format",
+      "url": "https://www.producthunt.com/r/KPVDXQPL47BPDU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "dev",
+        "marketing"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/atelier-social-mcp?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1339122",
+      "name": "HobCrew",
+      "tagline": "Ready-made AI crews for everyday routines",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/2a33a44a-2b08-4fc2-aab0-8acab16271d5.svg?auto=format",
+      "url": "https://www.producthunt.com/r/XJQTMFUUL5DOZT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "productivite"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/hobcrew?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1339298",
+      "name": "REA Cloud",
+      "tagline": "Reverse engineer software in your browser",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/1ccf7524-50b0-49b1-a936-f24e41ab9989.png?auto=format",
+      "url": "https://www.producthunt.com/r/3ZH2KDXG3RPJCL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "dev"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/rea-cloud?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1334792",
+      "name": "Vigil",
+      "tagline": "Know what your AI coding agent actually did.",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/419096f8-e101-4f29-ad8e-825e245a63cd.png?auto=format",
+      "url": "https://www.producthunt.com/r/4LRVMNHNSOJH6R?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "dev"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/vigil-18?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1339716",
+      "name": "Comitia AI",
+      "tagline": "Let AI know your company's context and solve real problems",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/1ceeabb3-8625-4da9-98a5-539928972d37.svg?auto=format",
+      "url": "https://www.producthunt.com/r/ZWN6T2H2FTIHJC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "productivite",
+        "dev"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/comitia-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1339395",
+      "name": "LugaReader",
+      "tagline": "Read EPUB and PDF aloud offline, right on your device",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/0f8464c7-8f5e-4e86-877c-9cf354eba712.png?auto=format",
+      "url": "https://www.producthunt.com/r/B3IMFLTIAV5GGR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "productivite"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/lugareader?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1338634",
+      "name": "Website Audit",
+      "tagline": "Understand website issues and learn how to fix them",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/5f74e1db-cd55-4489-bcb8-e9e2273e76cf.jpeg?auto=format",
+      "url": "https://www.producthunt.com/r/7EL2CVOHWAATEF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "marketing"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/website-audit-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1337364",
+      "name": "YoEmoji",
+      "tagline": "Animated WhatsApp stickers made from your selfie",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/830268fd-d187-4d24-a46c-9fd951e0fb5d.png?auto=format",
+      "url": "https://www.producthunt.com/r/4TNQUN7DCKQCCQ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "autre"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/yoemoji?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1336460",
+      "name": "PayPromise",
+      "tagline": "Turn \"I'll pay Friday\" into a promise you can track",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/791f31c6-ed59-4f72-afc9-e2534224ff7a.png?auto=format",
+      "url": "https://www.producthunt.com/r/VXQPLWVHF22PH5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "finance"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/paypromise?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1322083",
+      "name": "Landbase",
+      "tagline": "Go beyond web search with business data built for AI agents.",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/4c02f7f6-0650-4357-9908-804e01a1dba2.png?auto=format",
+      "url": "https://www.producthunt.com/r/6U5QVNNTUBYSUF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "dev"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/landbase?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1338819",
+      "name": "AI Video Generator",
+      "tagline": "Turn your photos into ready-made video scenes",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/d56542e3-5486-48e0-9d94-67120690a802.svg?auto=format",
+      "url": "https://www.producthunt.com/r/RZ455A2EWDIKR6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "video",
+        "image"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/ai-video-generator-8?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1339424",
+      "name": "Amazon Ergo",
+      "tagline": "Amazon's open-weight coding AI at 400+ tokens/sec",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/9d655fc6-e8ce-454e-a3af-83a13e417e13.png?auto=format",
+      "url": "https://www.producthunt.com/r/LKEAIVFAWQDDVF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "dev"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/amazon-ergo?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1339102",
+      "name": "Apanto",
+      "tagline": "AI voice agents from your docs for phone (SIP) & websites",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/5e740042-3b79-4fe4-bae2-1aa6df9ff0ea.png?auto=format",
+      "url": "https://www.producthunt.com/r/ETJVILRKY52MIC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "autre"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/apanto?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1339667",
+      "name": "Adnome",
+      "tagline": "Stop Google Ads waste. Manage campaigns safely via MCP.",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/6eda44ae-682f-4bd7-8645-a19d3d3ab765.png?auto=format",
+      "url": "https://www.producthunt.com/r/U4XYAX6NGIM5L4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "marketing"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/adnome?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1338737",
+      "name": "Scigantic",
+      "tagline": "Democratizing access to the world's most important datasets",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/4fe8bcb8-e474-429f-9a8c-735d90201263.png?auto=format",
+      "url": "https://www.producthunt.com/r/NDVEYW2V2MP7BE?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "data"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/scigantic?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1337394",
+      "name": "Striv",
+      "tagline": "Free multi-asset charts (no login) + AI trade journal",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/0c7ae5c6-aecc-453f-8090-3e7e2e574508.png?auto=format",
+      "url": "https://www.producthunt.com/r/CENM6EDS3PZUSP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "finance"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/striv?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1336624",
+      "name": "Xaminat",
+      "tagline": "Find what could get your website fined, before you launch",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/f4944890-0acd-49c1-88e8-4df65b5f5881.png?auto=format",
+      "url": "https://www.producthunt.com/r/OOIQIJS2GR2WIC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "dev"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/xaminat?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1332335",
+      "name": "Capable",
+      "tagline": "AI cap table software with unlimited stakeholders",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/d9cefccb-9c1f-4519-8fff-285199bfef5e.svg?auto=format",
+      "url": "https://www.producthunt.com/r/VTX62O6LHKAAKA?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "finance"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/capable-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1339659",
+      "name": "A Day in Chentang: 5-Lens Cinematic Vlog",
+      "tagline": "One character, five lenses, one cinematic day",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/b93ea1b1-bdee-452e-bf41-bccc935131b2.png?auto=format",
+      "url": "https://www.producthunt.com/r/LKBGPYRGTIKY6S?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "productivite"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/alphadrama?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1332087",
+      "name": "Nookshift",
+      "tagline": "Try a new look on your room photo before you buy paint",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/94c6c14c-da1b-4659-a1ef-a284226de0b2.svg?auto=format",
+      "url": "https://www.producthunt.com/r/V5QPCMSTEOVDEA?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "design"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/nookshift?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1338492",
+      "name": "PeTal Chat AI B4",
+      "tagline": "Your Private Offline AI Chat  No Internet No Monthly Fees!",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/aa47ef8a-4bbc-4404-8665-6b16af8ff7dc.png?auto=format",
+      "url": "https://www.producthunt.com/r/LI6MQUZG7SQON2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "autre"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/petal-chat-ai-b4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1338585",
+      "name": "Alpever",
+      "tagline": "AI voice agents that automate dealership calls & follow-ups",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/9b9cad62-e6b4-4c65-931d-fded3af854f1.png?auto=format",
+      "url": "https://www.producthunt.com/r/OVJSIFCUCLOQXF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "audio"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/alpever?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1339682",
+      "name": "NexaCore AI",
+      "tagline": "24/7 AI crypto scam shield, live charts & safe DEX swap",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/435b8473-e765-4573-af32-d2de467221cf.jpeg?auto=format",
+      "url": "https://www.producthunt.com/r/HWZT6MUOJ74G2L?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "autre"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/nexacore-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1338668",
+      "name": "Mecenai",
+      "tagline": "AI sales concierge for artists and galleries",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/15537a22-61eb-4186-82a3-98bc9ee854f1.png?auto=format",
+      "url": "https://www.producthunt.com/r/AOFZ4N6LVMS3WN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "autre"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/mecenai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1338747",
+      "name": "MeshLite",
+      "tagline": "Add a face to your LiveKit, Pipecat or ElevenLabs agents",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/dae7262d-e9fe-4b4f-b594-d35a81957352.png?auto=format",
+      "url": "https://www.producthunt.com/r/FJQ5UIK5CRGDY4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "dev"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/meshlite?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1338833",
+      "name": "Rhebok",
+      "tagline": "Switch coding agents and keep one local memory",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/launch-image-uploads/009cdcbc-c3c0-49f2-83d0-a6e8c552d314/acc782a4559faca5042fdb48aa773b8bd09a156b2d925810882d97528d3db63e.png?auto=format",
+      "url": "https://www.producthunt.com/r/FITXHMBF2CF6R7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "dev"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/rhebok?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1337975",
+      "name": "Liushanmen",
+      "tagline": "Track product recalls and trace claims to their sources",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/f4981557-34d0-431d-971c-c40787f21da9.png?auto=format",
+      "url": "https://www.producthunt.com/r/4ZM4H6IUARNBL7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "productivite"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/liushanmen?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1335543",
+      "name": "Quizember",
+      "tagline": "Turn your selfie into an AI character card",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/7b32edde-a712-4c75-adb6-ca53395fe057.png?auto=format",
+      "url": "https://www.producthunt.com/r/C5PYZ2TLVO7ACR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "design"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/quizember?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1339532",
+      "name": "Innflows AI Readiness Audit",
+      "tagline": "Zero-dependency CLI & MCP to audit AI search readiness",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/19995a55-dfe7-42fa-a716-4331dd464387.svg?auto=format",
+      "url": "https://www.producthunt.com/r/24YGTQWFU3FPVD?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "marketing",
+        "dev"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/innflows-ai-readiness-audit?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1338905",
+      "name": "Tabby SQL",
+      "tagline": "Free SQL client for Mac & iPhone with on-device AI",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/bab0ee4a-7170-4c13-a6c2-e50dd42674ed.png?auto=format",
+      "url": "https://www.producthunt.com/r/UFU2WHYPS54G2K?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "dev"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/tabby-sql?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1339658",
+      "name": "Pinch",
+      "tagline": "Turn cooking Reels and Shorts into recipes",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/452e6876-3e7c-49dd-9609-e24b9a9b006d.png?auto=format",
+      "url": "https://www.producthunt.com/r/F5YHWASX2PJR72?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "autre"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/pinch-78?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1338755",
+      "name": "Faborable by faborapi",
+      "tagline": "Build full-stack apps that survive a closed tab",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/launch-image-uploads/bc2300c1-271f-49bb-a6dd-81faf2909054/89e1f8d0a5324bdb927f860353b2f1814706a0295a08c2f7a42dbc5938cdc079.png?auto=format",
+      "url": "https://www.producthunt.com/r/L5LCSFXMNB57BW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "dev"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/faborable-by-faborapi?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1339010",
+      "name": "Superagento",
+      "tagline": "Automate More. Spend Less.",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/a664823a-7d73-4d42-b0b5-c5b3b1feee79.png?auto=format",
+      "url": "https://www.producthunt.com/r/7AZYMBHQ32P537?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "productivite",
+        "dev"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/superagento?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1338868",
+      "name": "Textify AI",
+      "tagline": "Productivity",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/422d61e1-91aa-4478-848d-af83f112ba81.jpeg?auto=format",
+      "url": "https://www.producthunt.com/r/QWWFVERNISKWUN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "productivite"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/textify-ai-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1331111",
+      "name": "Ovation",
+      "tagline": "AI review replies and review requests for local businesses",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/22aeedd2-f7a7-43e7-9984-0f0a9d384723.png?auto=format",
+      "url": "https://www.producthunt.com/r/SFV3M3UIB5M33X?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "marketing"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/ovation-4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1339794",
+      "name": "Goome",
+      "tagline": "Desktop app to stop slouching behind your desk.",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/9dade977-e201-48e4-87e4-fae26047843e.png?auto=format",
+      "url": "https://www.producthunt.com/r/H7PGRUAIQNADMY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "productivite"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/goome?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1339068",
+      "name": "StackQuoter",
+      "tagline": "Real monthly costs, pros & cons across 21 AI & SaaS stacks",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/b80eeece-53a8-4f21-9920-a3ca5b67689d.svg?auto=format",
+      "url": "https://www.producthunt.com/r/YE232DVXWYDOWC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "productivite"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/stackquoter?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1339066",
+      "name": "Reikn",
+      "tagline": "AI for M&A teams: DCF, LBO models, and deal documents",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/7b8ad23d-0187-4440-b123-662d5c9877df.png?auto=format",
+      "url": "https://www.producthunt.com/r/HQKNPLJQFYRCCC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "finance"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/reikn?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1337825",
+      "name": "Yapped",
+      "tagline": "Turn your group chat into a pack of collectible cards",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/7f27276d-1c18-4e6b-ba4f-b7a690e94cb5.png?auto=format",
+      "url": "https://www.producthunt.com/r/NX6J3MYD7QZXGY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "autre"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/yapped?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1318025",
+      "name": "TalkShop",
+      "tagline": "AI answers on product pages, only from your own info",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/9757dd4e-9390-49a7-a876-a1bd01756f1e.png?auto=format",
+      "url": "https://www.producthunt.com/r/337ACID4QDLYDK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "autre"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/talkshop?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1339078",
+      "name": "Mood Kit",
+      "tagline": "Vue and Nuxt SaaS Boilerplate with a Laravel API",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/e212b361-3a82-4dba-a3bd-adb3034f7711.png?auto=format",
+      "url": "https://www.producthunt.com/r/BAFAX4NQXUAA2Z?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "design"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/mood-kit?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1338621",
+      "name": "ArthikLens",
+      "tagline": "Family portfolios, planned clearly",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/f0e415f1-d07b-4195-9406-b6b740642126.svg?auto=format",
+      "url": "https://www.producthunt.com/r/VNZC226IUO3TGW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "finance"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/arthiklens?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1335084",
+      "name": "untaught",
+      "tagline": "Learn music production by doing it, right in your browser",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/3457d859-688f-4b91-ac3f-e3b55d31152b.svg?auto=format",
+      "url": "https://www.producthunt.com/r/RKAOX4MGYBVUOJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "audio"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/untaught?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1339456",
+      "name": "Actualis",
+      "tagline": "Workload-based AI model selection",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/dfe27f6e-8578-4812-af42-baeceb2a4f93.png?auto=format",
+      "url": "https://www.producthunt.com/r/VPVEOBZF5ELZKH?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "productivite",
+        "dev"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/ai-model-decision-audit-desktop?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1334383",
+      "name": "ArivaanAI Assistant",
+      "tagline": "Talk to AI in real time, with live interpreter mode",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/b6dbb322-d2aa-455a-ad0c-eb532f55ed85.png?auto=format",
+      "url": "https://www.producthunt.com/r/LCCQ3NXQUYYRYS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "productivite",
+        "audio"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/arivaanai-assistant?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
+    {
+      "id": "ph-1336203",
+      "name": "Autonomous Marketing Systems Installer",
+      "tagline": "Installs an AI marketing agent on hardware you own",
+      "tagline_fr": null,
+      "logo": "https://ph-files.imgix.net/029cb28a-9ac8-4b47-92e6-26f6b59cfa2f.gif?auto=format",
+      "url": "https://www.producthunt.com/r/OSLB7KLPF4CFGW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "categories": [
+        "marketing"
+      ],
+      "pricing": "a-verifier",
+      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
+      "no_credit_card": null,
+      "source": "producthunt",
+      "source_url": "https://www.producthunt.com/products/autonomous-marketing-systems-installer?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
+      "launched_at": "2026-12-02T08:01:00Z",
+      "youtube": null
+    },
     {
       "id": "ph-1337259",
       "name": "WHEN V3",
@@ -3636,1822 +5450,6 @@
       "source": "producthunt",
       "source_url": "https://www.producthunt.com/products/audivise-ai-voice-to-text?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
       "launched_at": "2026-11-30T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334838",
-      "name": "Argus",
-      "tagline": "The open canvas for coding agents",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/1db7ae33-d38f-4c9f-86f6-af5265432ad1.png?auto=format",
-      "url": "https://www.producthunt.com/r/IPAF6JOHA3WFAF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "dev"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/argus-16?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334550",
-      "name": "Santa Call",
-      "tagline": "Personalized Santa Voice · Free Preview · No Sign-up",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/fed2db94-116a-4b2c-bdc6-19290d7504ae.png?auto=format",
-      "url": "https://www.producthunt.com/r/YDXD6ADCMHGMUL?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "autre"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/santa-call?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1335001",
-      "name": "Toripe",
-      "tagline": "The AI-First Platform for Educational Institutions",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/25cfc173-7ae0-47eb-9f21-fc0a8dec360d.svg?auto=format",
-      "url": "https://www.producthunt.com/r/BTMNFRM7S3V4UK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "autre"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/toripe?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1335053",
-      "name": "Debrief",
-      "tagline": "AI exit interviews for every customer who cancels",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/launch-image-uploads/f20830d2-d01f-46c1-bc67-9855ee6dcc38/82323fa3156636ad94a87e1f5fa2757469eae3773c248884dccedef98977c064.png?auto=format",
-      "url": "https://www.producthunt.com/r/EYQV3IDVXTKMUK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "autre"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/debrief-5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334923",
-      "name": "Kovik intelligence AI",
-      "tagline": "Free LLM and creation studio in India",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/9d5d3f23-c450-4832-aa5a-3a20a53dc0f5.jpeg?auto=format",
-      "url": "https://www.producthunt.com/r/TH2MKELFZTUVKZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "productivite",
-        "dev"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/kovik-intelligence-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1335271",
-      "name": "Evolving Profile 6.2",
-      "tagline": "Local-first AI Memory OS for Claude Code, Codex & MCP",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/16527037-f60a-4fd6-a7cd-d1cbbec6b3da.png?auto=format",
-      "url": "https://www.producthunt.com/r/4SM623AE7BMWQ7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "dev"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/evolving-profile-6-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334873",
-      "name": "neatly",
-      "tagline": "Free check for Airbnb, rental car and landlord damage bills",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/a74b560c-f395-41ef-8681-c3d6eb5486fd.png?auto=format",
-      "url": "https://www.producthunt.com/r/G5VAK54OOKNT73?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "autre"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/neatly-3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334594",
-      "name": "Ocelot Blox",
-      "tagline": "#1The Best",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/6d39c028-21af-4372-a649-d73c7a71ec02.png?auto=format",
-      "url": "https://www.producthunt.com/r/NK5RVR3JQR2DYS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "autre"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/ocelot-blox?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1335354",
-      "name": "AION Sentinel",
-      "tagline": "Forensic accounting evidence for Indian listed companies",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/ef62996e-d41d-41eb-bf1f-4281e32561db.png?auto=format",
-      "url": "https://www.producthunt.com/r/BS4XOWQ4R2CKJC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "finance"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/aion-sentinel?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1309344",
-      "name": "Vuneli",
-      "tagline": "AI that handles SME sustainability paperwork",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/a78fe840-a65a-404a-b020-7a0ab2b8b472.png?auto=format",
-      "url": "https://www.producthunt.com/r/FHGI3NNMZHIRFN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "autre"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/vuneli?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334617",
-      "name": "RMLabs Finance",
-      "tagline": "AI financial leak audit for small businesses",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/b5c91843-be31-43ae-9dc1-b184ba3dd21e.png?auto=format",
-      "url": "https://www.producthunt.com/r/6RHCDW2XOZODWA?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "finance"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/rmlabs-finance?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1335089",
-      "name": "AI Tool Dealer",
-      "tagline": "Directory and verified private access for 200+ AI tools",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/096c5b46-8157-4fce-a415-a10c8418c5f6.png?auto=format",
-      "url": "https://www.producthunt.com/r/F2WPSG2AX5WC2W?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "productivite"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/aitoolspremium?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334741",
-      "name": "Hiring Veterans",
-      "tagline": "Translate military MOS & transcripts into civilian jobs",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/3b5b1a0b-7132-4bb0-a201-cf726febcab1.jpeg?auto=format",
-      "url": "https://www.producthunt.com/r/BNV3SSY2XY5EMD?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "autre"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/hiring-veterans?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334354",
-      "name": "AvatarCut",
-      "tagline": "Turn photos and scripts into talking avatar videos",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/74b9da8f-6295-474f-88b3-40f2c4b59979.png?auto=format",
-      "url": "https://www.producthunt.com/r/44IYCIJIRU6XFH?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "video"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/avatarcut?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1331908",
-      "name": "Voice Cursor",
-      "tagline": "Speak to your computer. It handles the rest",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/a77092fe-ac84-4027-bf53-7d18528d498a.png?auto=format",
-      "url": "https://www.producthunt.com/r/LSZGQIHIANAIL3?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "productivite",
-        "ecriture"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/voice-cursor?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334762",
-      "name": "VectorizeAny",
-      "tagline": "Convert any blurry image to clean SVG, PDF, EPS & DXF",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/3760402c-ea9c-473c-9efc-73dc3243849b.png?auto=format",
-      "url": "https://www.producthunt.com/r/WZK337KJWTUBBO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "design",
-        "dev"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/vectorizeany?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1327489",
-      "name": "GLM-5.4",
-      "tagline": "Z.ai's first loop transformer, built for coding",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/5d1dda99-c71b-4448-959e-82c4576a2b9f.svg?auto=format",
-      "url": "https://www.producthunt.com/r/SKQFIMSPT23AQN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "autre"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/z-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1328322",
-      "name": "Bobble.do",
-      "tagline": "Every Mac deserves its own bobblehead",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/b1c51910-9d98-4d4a-b5c6-ea6d143ebbf8.webp?auto=format",
-      "url": "https://www.producthunt.com/r/JTPIKFV4U6T6XU?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "productivite"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/bobble-do?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1316269",
-      "name": "ContentIn for Agents",
-      "tagline": "Schedule LinkedIn posts from Claude or ChatGPT, free",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/launch-image-uploads/1d40c49a-ec5c-4e8b-93e4-dfb33cff9c01/2582175a7b6ad40d9fd3e43dea44ab37655d1690358408f8ba0e761ac83067e0.png?auto=format",
-      "url": "https://www.producthunt.com/r/7SLFNIVUFD2BUR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "autre"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/contentin?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334313",
-      "name": "CallMitra AI",
-      "tagline": "AI calling agents for Indian businesses",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/b3cb770e-6938-4bc6-a146-ee345fd0fe07.jpeg?auto=format",
-      "url": "https://www.producthunt.com/r/5EEKX6SYVPDIG2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "marketing"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/callmitra-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1335056",
-      "name": "PAUWEB",
-      "tagline": "Social media automation bots for businesses and creators.",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/032e9f95-6d76-475a-8d0c-52d40f32ffa6.svg?auto=format",
-      "url": "https://www.producthunt.com/r/W66FA4XE4L6C7P?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "productivite"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/pauweb?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1321761",
-      "name": "AdsGroom",
-      "tagline": "Launch Meta & Google Search Ads with AI",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/launch-image-uploads/534f86c4-b80c-4c21-af0b-9e56a9a5dd66/c8468cb9862da5cd5a364e55117b154f917f67856a48db36d2d66e0e1cbf460d.png?auto=format",
-      "url": "https://www.producthunt.com/r/J7ARCVUNE4CYZM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "marketing"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/adsgroom?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334863",
-      "name": "HoldFloor",
-      "tagline": "voice-based group discussion practice with an AI panel",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/74ca19fc-8939-4b40-99f0-d6656b88879c.svg?auto=format",
-      "url": "https://www.producthunt.com/r/UK6RB6KJBFRYPN?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "autre"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/holdfloor?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334281",
-      "name": "Free Background Remover",
-      "tagline": "Remove photo backgrounds in your browser, no upload",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/88edfacd-73d3-49ee-9c67-5e094df9087f.vnd.microsoft.icon?auto=format",
-      "url": "https://www.producthunt.com/r/EZIEZQUGL6WW5H?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "image"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/free-background-remover-7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1333627",
-      "name": "Vers",
-      "tagline": "All that oversharing with AI? Make it a link in bio.",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/c1e117ce-bde5-4716-bc28-fe345f6e7256.png?auto=format",
-      "url": "https://www.producthunt.com/r/QWHASWAV4UZIAS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "autre"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/vers-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1335374",
-      "name": "ReplyRaven",
-      "tagline": "Get customers from Reddit without sharing your login",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/764ca18e-3b6e-44cc-872c-d6495e9e66a1.png?auto=format",
-      "url": "https://www.producthunt.com/r/BT2JGPIHPIRROM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "marketing"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/replyraven?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1335015",
-      "name": "FastFingers.ai",
-      "tagline": "Type faster with AI drills for your weakest keys",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/2a7f313a-b42e-44f8-b5c4-2fe1f915822e.png?auto=format",
-      "url": "https://www.producthunt.com/r/QREKKVJUZWVAPH?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "productivite"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/fastfingers-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1314355",
-      "name": "Krea Bots",
-      "tagline": "AI creative teammates with a face, a job and a memory",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/671a0f7d-0fd5-4d47-b631-34056c7ccb59.jpeg?auto=format",
-      "url": "https://www.producthunt.com/r/OJEGQD3KILHLYR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "autre"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/krea?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334699",
-      "name": "Swarm44 Science Check",
-      "tagline": "Get specialist feedback on your thesis in your AI chat",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/cb75e3d6-2053-4183-a1f4-67c6cf7e37fe.png?auto=format",
-      "url": "https://www.producthunt.com/r/YZ4WSPTHNR5NGV?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "productivite"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/swarm44-science-check?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1333450",
-      "name": "Tonify",
-      "tagline": "AI text-to-speech (MP3), tone rewriter & translator",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/92f3cdb6-a56d-4273-8a27-7425874e6399.png?auto=format",
-      "url": "https://www.producthunt.com/r/NWL65WSBUOLRRY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "productivite"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/tonify?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1317684",
-      "name": "RedFlag AI",
-      "tagline": "Polygraph-style tool | manipulation signals in videos",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/53ce881d-3609-40e0-94ae-b0c4e8ce06ec.png?auto=format",
-      "url": "https://www.producthunt.com/r/7OGUUJLXXKRI2R?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "data",
-        "video"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/redflag-ai-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1321671",
-      "name": "LinkedInRank",
-      "tagline": "Check your LinkedIn by link, then apply with your own AI",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/6d2c2229-b856-48c6-9782-b17a7227920e.png?auto=format",
-      "url": "https://www.producthunt.com/r/SKHSRW5P63EMWO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "productivite"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/linkedin-rank?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334925",
-      "name": "TradeGate",
-      "tagline": "Deterministic execution firewall for AI trading agents",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/0e6e7b23-e95a-4c4d-a497-87c15ac3d12e.svg?auto=format",
-      "url": "https://www.producthunt.com/r/QL5UIHQKX25KEM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "finance",
-        "dev"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/tradegate-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1335110",
-      "name": "Site in One",
-      "tagline": "Website prompts for AI builders, each with a live preview",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/ce690db2-71ee-42c7-af34-169c101eecf3.png?auto=format",
-      "url": "https://www.producthunt.com/r/AMWEC5MLK7BCIX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "design"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/site-in-one?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1335114",
-      "name": "Soft Skin",
-      "tagline": "AI skin analysis & skincare product suggestions (amazon.com)",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/9a3db311-cabd-4427-8d77-3464f7c3670f.png?auto=format",
-      "url": "https://www.producthunt.com/r/ZMOIGKYNA4XOPI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "autre"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/soft-skin?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1335145",
-      "name": "NextLLMs",
-      "tagline": "Multiple AI models. One platform. One account.",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/5a95b7dd-b337-4d70-b5c4-7b943ed9ad3f.png?auto=format",
-      "url": "https://www.producthunt.com/r/5NNHA2PMUUI27A?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "productivite",
-        "dev"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/nextllms?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1335382",
-      "name": "QAonAir",
-      "tagline": "AI-Powered QA Marketplace for Teams and Testers",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/51f76df3-a01a-4d02-8e00-052b0f71cd69.svg?auto=format",
-      "url": "https://www.producthunt.com/r/YUOE73RSHZDUO4?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "dev"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/qaonair?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334831",
-      "name": "Inference Engineering, from Scratch",
-      "tagline": "How LLMs are served, from GPU memory to routing.",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/42997d3c-e086-439b-b450-dec5f222af3c.png?auto=format",
-      "url": "https://www.producthunt.com/r/KZ7RATGAYD2YSJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "autre"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/inference-engineering-from-scratch?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1335209",
-      "name": "AquaLog",
-      "tagline": "Offline aquarium parameter log, AI checkup & tank tools",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/7a6ce4de-8a21-46b6-ad48-52fff29c23d4.png?auto=format",
-      "url": "https://www.producthunt.com/r/VBWCYXRVAEBSCR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "autre"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/aqualog?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1335212",
-      "name": "AMKOAY AI",
-      "tagline": "Your personal autonomous AI agent.",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/1c9b778a-0192-40e6-beb8-2fbcfb86e6c3.png?auto=format",
-      "url": "https://www.producthunt.com/r/SN2EWBRR7HCGMM?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "productivite",
-        "finance"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/amkoay-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1335270",
-      "name": "voiceaiagents.io",
-      "tagline": "Compare voice AI agents, with prices checked at the source",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/3a8e4151-6ab1-454e-9d81-5b465f0c0e5d.png?auto=format",
-      "url": "https://www.producthunt.com/r/TUVJDLYLFS2NM6?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "dev"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/voiceaiagents-io?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1335417",
-      "name": "Laras",
-      "tagline": "Spreadsheets that send invoices and work with your AI",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/954f790d-e69c-4fc1-a614-9c487b41f5ff.png?auto=format",
-      "url": "https://www.producthunt.com/r/RCUA632YZCPTPS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "productivite",
-        "data"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/laras?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1335129",
-      "name": "Optibox SEO Writing Tool",
-      "tagline": "Write content that ranks in Google and AI results",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/1507c9fa-8a56-4015-b56f-4a7345ef3e63.vnd.microsoft.icon?auto=format",
-      "url": "https://www.producthunt.com/r/IFE2OVQPX4OFY2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "marketing"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/optibox-seo-writing-tool?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1335356",
-      "name": "dibsay",
-      "tagline": "Find business ideas from real user pain points on X",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/b7e02ebe-ed4b-4c33-9704-fa9d79af2e5f.png?auto=format",
-      "url": "https://www.producthunt.com/r/IGEUK7NCDS4ZGW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "autre"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/dibsay?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334999",
-      "name": "Townpick",
-      "tagline": "See if ChatGPT recommends your local business",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/871bc5c4-6622-487b-9a03-929fece7bfc6.png?auto=format",
-      "url": "https://www.producthunt.com/r/6KCXEWD2FXXT6U?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "marketing"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/townpick?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1335128",
-      "name": "SupportEasy",
-      "tagline": "AI drafts your Gmail & DM support replies, in your voice",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/7eb6fc6d-716a-4319-b7fd-3d5dbaccd958.png?auto=format",
-      "url": "https://www.producthunt.com/r/D57DW6SIIL5R35?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "autre"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/supporteasy?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1335200",
-      "name": "Neatscout: AI Home Organizer",
-      "tagline": "Declutter & room style ideas",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/ce212798-ddd1-4c76-b15f-6148f82e323f.png?auto=format",
-      "url": "https://www.producthunt.com/r/VLPW2LEZENT2TK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "autre"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/neatscout-ai-home-organizer?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334488",
-      "name": "Magi2",
-      "tagline": "Cinematic MAGI-2 AI videos with synced audio. Try it free.",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/591c490a-ab0d-4267-a51d-7212ce1ab59b.png?auto=format",
-      "url": "https://www.producthunt.com/r/YJBHK2SMLBFOPZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "video"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/magi2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1324631",
-      "name": "OpenAI MedChemBench",
-      "tagline": "OpenAI's benchmark for AI in medicinal chemistry",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/9fd621a4-b26b-4233-8b30-d91bd841ff1b.jpeg?auto=format",
-      "url": "https://www.producthunt.com/r/VLTIBXL7GL5WHX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "autre"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/openai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334440",
-      "name": "Kiree.net",
-      "tagline": "One key for 100+ AI models — text, images, video and voice",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/82f30361-1d1a-40da-9c43-b92cdee7de6e.webp?auto=format",
-      "url": "https://www.producthunt.com/r/3TRWQKDGMZVFOR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "autre"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/kiree-net?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334625",
-      "name": "Call0",
-      "tagline": "Voice / Email / Whatsapp Agents for SMB´s",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/9a18708c-2331-47bd-935b-2851ec5a7076.png?auto=format",
-      "url": "https://www.producthunt.com/r/37ZVMFUNWMYPSP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "autre"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/call0?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334388",
-      "name": "ClipStudio.me",
-      "tagline": "Free AI shorts, video editing and media tools",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/03df255d-4496-42be-9e3d-55a72cab9e9a.png?auto=format",
-      "url": "https://www.producthunt.com/r/J3H72NNV7VYQKW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "video"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/clipstudio-me?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334872",
-      "name": "Fewzon",
-      "tagline": "An AI receptionist that answers every call, 24/7",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/4f9ae38c-29af-49b6-81be-794fbb3d75ac.png?auto=format",
-      "url": "https://www.producthunt.com/r/WAVTB3PDR2JS2M?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "chatbot"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/fewzon?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334038",
-      "name": "Aloud",
-      "tagline": "Turn spoken thoughts into clear drafts on iPhone",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/332486c2-7fbf-457b-94b4-d5173d40afee.png?auto=format",
-      "url": "https://www.producthunt.com/r/G2FD2JFY2MTOIY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "ecriture"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/aloud-5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334517",
-      "name": "Ametriq Spectra",
-      "tagline": "Find the flaws. Fix them with a PR",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/launch-image-uploads/d3fa6431-8812-479d-b929-1df5056dc3ff/4126a11fbcc3b6e3ac30991f19b10acb6cfc0f92e1e1d1c0f5dd9a11e4919d2d.png?auto=format",
-      "url": "https://www.producthunt.com/r/6QKIIYAZJAZC3T?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "dev"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/ametriq-spectra?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334582",
-      "name": "vlo",
-      "tagline": "A tiny durable execution engine in WASM",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/2d89b568-6228-4c01-a218-9c8061e0071d.png?auto=format",
-      "url": "https://www.producthunt.com/r/MII7JI6XAR4UPA?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "autre"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/orbi-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334403",
-      "name": "FINANCE AI GLOBAL",
-      "tagline": "AI-powered budgeting, savings and deals in Telegram",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/8f77cc21-9734-440e-b74d-8c1827e38d2f.png?auto=format",
-      "url": "https://www.producthunt.com/r/4MCZV35ZJITHHR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "finance"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/finance-ai-global?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334114",
-      "name": "UsingOpen Studio",
-      "tagline": "Train, run, export models locally. Private, unlimited.",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/a44316fe-d6de-4d81-8f5f-e6dfbaf170fd.png?auto=format",
-      "url": "https://www.producthunt.com/r/3CJOXQDME3YSFA?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "dev"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/usingopen?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334336",
-      "name": "FounderConnect",
-      "tagline": "Only AI Startups. Only Verified Profiles. No Noise",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/b6fe1908-e44e-4bed-893d-7e3aa7d78515.svg?auto=format",
-      "url": "https://www.producthunt.com/r/QTHTWBFYAOQNJT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "design"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/founderconnect?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334468",
-      "name": "LocateLens",
-      "tagline": "AI Photo Location Finder",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/62f1178b-6f0c-4707-bd74-08557f6222dc.svg?auto=format",
-      "url": "https://www.producthunt.com/r/Y2K3QOU4MZ5QIY?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "dev"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/locatelens?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334515",
-      "name": "THRPY.chat",
-      "tagline": "Supportive AI voice chat with memory you control",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/6df24604-98cc-4b1c-9c45-3bd8b6540224.x-icon?auto=format",
-      "url": "https://www.producthunt.com/r/33EAOI5FIDQJLI?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "autre"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/thrpy-chat?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334254",
-      "name": "OpenCode Bridge",
-      "tagline": "Local OpenAI-compatible API and chat for OpenCode models",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/3be36c69-6458-4a38-a1b1-1762caa6482b.svg?auto=format",
-      "url": "https://www.producthunt.com/r/EOL3QJMK3FFH4A?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "dev"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/opencode-bridge?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1324920",
-      "name": "Compilerium",
-      "tagline": "Run code in 11 languages, right in your browser",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/0969b55c-a022-4185-95ae-569472ee7872.png?auto=format",
-      "url": "https://www.producthunt.com/r/GRVJKKWSCJJKBJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "dev"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/compilerium?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1335247",
-      "name": "OutbidMyAI",
-      "tagline": "Launch your AI product for free. Let the community decide.",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/ee2cafdf-5ac4-4500-992f-30778f4ef142.svg?auto=format",
-      "url": "https://www.producthunt.com/r/2GC6BPEGTOUAVR?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "autre"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/outbidmyai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334767",
-      "name": "AI Chat Exporter",
-      "tagline": "Export AI chats to clean PDF, Word, Markdown & HTML",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/d571a05e-f50d-4263-a656-d1fc76b383ad.jpeg?auto=format",
-      "url": "https://www.producthunt.com/r/L3PF7UXF2STAHA?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "productivite"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/ai-chat-exporter-5?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1335383",
-      "name": "Motioner",
-      "tagline": "Image to Video AI that brings any photo to life",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/0748cbee-0f2b-442c-b3c7-202cd6699a58.png?auto=format",
-      "url": "https://www.producthunt.com/r/6VSBYSCWTSYE25?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "video",
-        "image"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/motioner-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334751",
-      "name": "Viddit AI",
-      "tagline": "Image to video AI from photos, video and audio references",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/268b9ba1-3802-46ef-8304-6abb80f8b0bc.png?auto=format",
-      "url": "https://www.producthunt.com/r/VIK6NE36SCVPUQ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "design",
-        "video"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/viddit-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334451",
-      "name": "CalliopeLabs",
-      "tagline": "AI video generator from viral references, with MCP and API",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/fcc4abc8-a2df-441c-822c-503dd4657037.png?auto=format",
-      "url": "https://www.producthunt.com/r/B3UOX55OIZT3AT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "marketing",
-        "video"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/calliopelabs?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1335153",
-      "name": "Wawe Journal",
-      "tagline": "Free Trading Journal with AI Agents & Backtesting App",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/9a7197ce-0430-4add-b23c-ebae8a9848f3.png?auto=format",
-      "url": "https://www.producthunt.com/r/ARDNDFS5I3CPVC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "data"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/wawe-journal?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1335376",
-      "name": "DecorAI: AI Interior Design",
-      "tagline": "Redesign any room from one photo with AI in 10 seconds",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/2f27dc10-814a-4d91-af72-89bbf3b0026d.png?auto=format",
-      "url": "https://www.producthunt.com/r/Y3OOSDUMPODRIF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "design"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/decorai-ai-interior-design?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334698",
-      "name": "FRAMeless AI",
-      "tagline": "Your Business. Your AI. Your Freedom.",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/962b511b-5a0f-455c-a111-cbd8549cdadb.webp?auto=format",
-      "url": "https://www.producthunt.com/r/Q6CLXXDUWBXURQ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "productivite"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/frameless-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1335257",
-      "name": "RestaurantDoctorAI",
-      "tagline": "24/7 AI phone ordering, table bookings & menu SEO audits",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/ed8645c2-cedb-451f-9700-b6600314900c.png?auto=format",
-      "url": "https://www.producthunt.com/r/LMALY5HADT4NUQ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "marketing"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/restaurantdoctorai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1335190",
-      "name": "Lingather Live",
-      "tagline": "Live bilingual captions in your Chrome tab",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/9d189c14-6cd8-4e15-8cc2-11f54b3d70a2.png?auto=format",
-      "url": "https://www.producthunt.com/r/X5JPYZ5QHUWS6C?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "autre"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/lingather-live?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334992",
-      "name": "Refruna: AI Reflection",
-      "tagline": "Private CBT journal powered 100% by on-device Apple AI",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/79f6ce00-6b90-4b66-96cc-d22e94ea7789.png?auto=format",
-      "url": "https://www.producthunt.com/r/OG7NBYMWQM2E2Y?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "autre"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/refruna-ai-reflection?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334915",
-      "name": "TrangoHub",
-      "tagline": "Manage sales, projects, people and finance in one platform",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/83ab8253-9404-4cdf-9556-2ed36c6bcfc5.png?auto=format",
-      "url": "https://www.producthunt.com/r/C4Z22C6HEB64TT?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "productivite"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/trangohub?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334824",
-      "name": "Beyond the Known",
-      "tagline": "Discover new AI tools, SaaS & tech worth knowing.",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/4ae9a754-ea55-4764-905c-8859a96d4ee4.png?auto=format",
-      "url": "https://www.producthunt.com/r/LTN56JNGIBK7E7?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "autre"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/beyond-the-known?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334737",
-      "name": "EOAIX",
-      "tagline": "Build fully functional apps with AI, right from your phone.",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/db7b52f9-c55c-4d6f-a998-a0022bd05c05.webp?auto=format",
-      "url": "https://www.producthunt.com/r/VBSRWFJRE4LA4Q?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "dev"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/eoaix?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334684",
-      "name": "Framed Fur",
-      "tagline": "A portrait of you and your pet, made from two photos",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/107ee7c0-29eb-492b-aa1c-ad80c8aff268.svg?auto=format",
-      "url": "https://www.producthunt.com/r/BVI4AHERDSQX3Z?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "image"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/framed-fur?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334611",
-      "name": "AIChatCask",
-      "tagline": "Folders, search & export for ChatGPT, Claude & Gemini",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/ae58a7c4-7a3f-4519-addc-6068bde5b0f5.png?auto=format",
-      "url": "https://www.producthunt.com/r/HTVTXBGWVBJOUX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "productivite"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/aichatcask?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334570",
-      "name": "TubeCrew",
-      "tagline": "Free YouTube SEO Tools.",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/c69b9b10-e672-46b1-b0b8-6e17b1fd880f.png?auto=format",
-      "url": "https://www.producthunt.com/r/IY57ZKSAJ5LRGF?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "productivite",
-        "dev"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/tubecrew?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334543",
-      "name": "Muse × Make Automation Blueprint",
-      "tagline": "Connect Muse to 1,000+ apps with Make in 1 hour—no code.",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/524ec5f0-7f3c-401d-bea4-4e19bb2e664a.png?auto=format",
-      "url": "https://www.producthunt.com/r/X6COBVA3LTMIWX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "productivite",
-        "dev"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/muse-x-make-automation-blueprint?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334393",
-      "name": "Write Super",
-      "tagline": "AI Humanizer and Writing Tools",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/c2c16a3d-da30-49d9-b3d4-d435056e7f61.svg?auto=format",
-      "url": "https://www.producthunt.com/r/6KNRHVW3VDKAFA?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "ecriture"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/write-super?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334356",
-      "name": "Hopcaster",
-      "tagline": "Personal AI news briefs, researched",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/008fb3bb-8160-4306-901b-64a974d6f38d.png?auto=format",
-      "url": "https://www.producthunt.com/r/6Z5QWZRCPAAWKC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "productivite"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/hopcaster?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334321",
-      "name": "Vehicron Dealership Management Software ",
-      "tagline": "Automotive Dealership Management System ",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/2d401f81-29dc-4f7d-9900-dd74068912a5.png?auto=format",
-      "url": "https://www.producthunt.com/r/ZCIOEBKB7JQITW?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "autre"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/vehicron-dealership-management-software?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334297",
-      "name": "Interview Spotter",
-      "tagline": "Four AI apps for your job search, no subscriptions",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/30f2cb94-670b-40ff-9e34-4d04eee8094b.svg?auto=format",
-      "url": "https://www.producthunt.com/r/VTBTXCB6Z4MSZH?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "productivite"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/interview-spotter?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1333620",
-      "name": "Cosvexa",
-      "tagline": "Every major AI model in one calm workspace",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/43bbaaa0-96c5-43b5-bb94-74cc0de1de1f.png?auto=format",
-      "url": "https://www.producthunt.com/r/MVFLDZMDMKHRYX?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "productivite",
-        "dev"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/cosvexa?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1324929",
-      "name": "Flashcards Master",
-      "tagline": "Turn PDFs into flashcards, reviewed with spaced repetition",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/f93cf87c-45c4-4518-8851-5650b9767212.png?auto=format",
-      "url": "https://www.producthunt.com/r/GQXDTSPUM2SCJS?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "productivite"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/flashcards-master?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1297178",
-      "name": "MathbookLM",
-      "tagline": "Handwritten math, verified answers, and simulations",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/5ba60363-cb57-4eaf-ab72-9b7baaed027a.png?auto=format",
-      "url": "https://www.producthunt.com/r/YB4Q3NB33E3SRQ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "autre"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/mathbooklm?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1316727",
-      "name": "Nexus SpaceNexus Espace",
-      "tagline": "The free all-in-one workspace for students",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/9cf7a77f-7830-448c-867f-ac14d23c607a.png?auto=format",
-      "url": "https://www.producthunt.com/r/IICK5RL2GEFTRJ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "productivite"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/nexus-spacenexus-espace?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334935",
-      "name": "removebackgrounds.ai",
-      "tagline": "Free HD background remover. No sign-up, no watermark",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/0add8887-5775-48e1-ad2a-fbaf541b166c.png?auto=format",
-      "url": "https://www.producthunt.com/r/73KFWHHTV4XRWB?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "design",
-        "image"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/remove-bg-io?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1333088",
-      "name": "FRANK AI",
-      "tagline": "The Real Estate Broker Operating System",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/77d68039-c8bb-412d-a2b5-5c0a06b11535.svg?auto=format",
-      "url": "https://www.producthunt.com/r/F5OPVVN25PSO3X?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "autre"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/frank-ai-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1335367",
-      "name": "Rankitect",
-      "tagline": "Find out why AI recommends your competitors, not you",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/0c627549-06be-40fc-8e00-75431f44b677.svg?auto=format",
-      "url": "https://www.producthunt.com/r/KNLY7QHTN3RZEZ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "marketing"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/rankitect?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1335358",
-      "name": "Gardener",
-      "tagline": "Code that cares for itself - with you in control.",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/721d98de-9581-4298-a1b0-4c768701400a.png?auto=format",
-      "url": "https://www.producthunt.com/r/UIRQO33SHGBOSG?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "dev"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/gardener-2?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334477",
-      "name": "ShapeForge",
-      "tagline": "Local-first parametric CAD with an AI design assistant",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/02dace17-ad84-47cb-8105-0a5987e7c1cd.png?auto=format",
-      "url": "https://www.producthunt.com/r/ISREFFB726RPCC?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "design"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/shapeforge?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1262397",
-      "name": "Tandri",
-      "tagline": "Keep your AI context across chats and tools",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/b7966e72-9b20-4b82-843c-4b3643c0318b.png?auto=format",
-      "url": "https://www.producthunt.com/r/7UQKIUZ65VSV7J?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "productivite"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/tandri?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334577",
-      "name": "Nova",
-      "tagline": "Never miss a lead. Reply in seconds",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/765fc4df-7d9e-4886-ae10-fefe76f1513a.png?auto=format",
-      "url": "https://www.producthunt.com/r/G6A2PD5MBOYKGO?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "marketing"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/nova-27?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1329246",
-      "name": "q",
-      "tagline": "ai q jarvic fur you",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/55ed140f-4bf6-45fd-9308-7d718d97a69e.jpeg?auto=format",
-      "url": "https://www.producthunt.com/r/JON6XCIMJ7NLDQ?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "marketing"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/qmetaram-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1333373",
-      "name": "Sheru Bhai",
-      "tagline": "Free AI photo & video generator with the viral lion boss",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/0f65c638-fbf7-4704-a960-f1be0cc99e33.png?auto=format",
-      "url": "https://www.producthunt.com/r/OWNDRSAFHGWLPP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "image"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/sheru-bhai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1334312",
-      "name": "Actaa AI",
-      "tagline": "Run a whole business on one login, with a private AI.",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/9adef2ab-2ac3-457d-8f60-3cd6da582dba.png?auto=format",
-      "url": "https://www.producthunt.com/r/ML5LCN5Y3MLGTP?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "productivite"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/actaa-ai?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
-      "youtube": null
-    },
-    {
-      "id": "ph-1329328",
-      "name": "Gemini Watermark Remover — PakARQ",
-      "tagline": "Erase Gemini watermarks from images & videos — free",
-      "tagline_fr": null,
-      "logo": "https://ph-files.imgix.net/00260adb-ff60-48b3-adb4-e1a0aa2fd841.png?auto=format",
-      "url": "https://www.producthunt.com/r/7XW22PTG4QGGAK?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "categories": [
-        "productivite",
-        "image"
-      ],
-      "pricing": "a-verifier",
-      "pricing_note": "Non confirme automatiquement, verifier sur le site avant de renseigner une carte.",
-      "no_credit_card": null,
-      "source": "producthunt",
-      "source_url": "https://www.producthunt.com/products/gemini-watermark-remover-pakarq?utm_campaign=producthunt-api&utm_medium=api-v2&utm_source=Application%3A+Radar+IA+Dashboard+%28ID%3A+297471%29",
-      "launched_at": "2026-11-29T08:01:00Z",
       "youtube": null
     }
   ]
